@@ -54,4 +54,4 @@ My projects span computer vision, natural language processing, and predictive mo
 
 ---
 
-*Open to part-time roles (20-25 hrs/week) in fintech, financial analysis, data analysis, or AI/ML in Auckland.*
+Open to part-time roles in fintech, financial analysis, data analysis, or AI/ML in Auckland - with full-time availability from December 2026.
